@@ -1,6 +1,20 @@
 # XXtra Spicy E22P / I2C firmware
 
-## New 2.8.2 alpha builds (2026-11-04)
+## Current standard build: 2.8.3.65961e2 Alpha (2026-11-29)
+
+Official Meshtastic **v2.8.3.65961e2** with the original E22P/I2C hardware settings.
+No additional MQTT hacks or experimental PR port. Older downloads remain below.
+
+| USB application | Bluetooth application | Source/build bundle |
+|---|---|---|
+| [UF2](firmware-spicy_e22p_i2c-2.8.3.65961e2.uf2) | [OTA ZIP](firmware-spicy_e22p_i2c-2.8.3.65961e2-ota.zip) | [Bundle](Spicy-E22P-I2C-2.8.3.65961e2.zip) |
+
+See [build details, credits and installation](docs/E22P-2.8.3.md) and
+[verification/checksums](verification/2.8.3.65961e2-standard.json).
+This is for **E22P/I2C**, not the E22-900M33S 2 W module. No device was flashed.
+The previous BLE verification timeout remains unverified on hardware.
+
+## Retained 2.8.2 alpha builds (2026-11-04)
 
 The 2.8.1 firmware downloads below are retained. New builds use official **v2.8.2.d5f1619** (d5f16191ca28b01b5024f590f04a67f25d66f1b1), not the revoked 2.8.2 release.
 
@@ -72,7 +86,7 @@ Use this firmware on the XXtra Spicy nRF52840 E22P hardware with the wiring abov
 ## Build another version with GitHub Actions
 
 1. Open [Actions → Build E22P I2C firmware](https://github.com/KF7R/spicy-meshtastic-firmware/actions/workflows/build-e22p.yml).
-2. Choose **Run workflow** and enter an official `meshtastic/firmware` release tag or full commit SHA. The default is the previously built `v2.8.1.8e6a88d`; choose a newer tag explicitly.
+2. Choose **Run workflow** and enter an official `meshtastic/firmware` release tag or full commit SHA. The default is `v2.8.3.65961e2`.
 3. After a successful run, download the `spicy-e22p-i2c-<run number>` artifact. It includes the UF2, ELF/HEX, generated variant source and verification report. Artifacts expire after 90 days.
 4. Review upstream radio/power changes and test the device before relying on a new version. Automatic UF2 checks establish file structure and target, not RF performance.
 

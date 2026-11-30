@@ -5,7 +5,7 @@ on:
       firmware_ref:
         description: Official meshtastic/firmware tag or full commit SHA
         required: true
-        default: v2.8.1.8e6a88d
+        default: v2.8.3.65961e2
         type: string
 permissions:
   contents: read

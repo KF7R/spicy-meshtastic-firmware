@@ -1,5 +1,14 @@
 # Changes
 
+## 2026-11-29
+
+- Added standard E22P/I2C alpha v2.8.3.65961e2 from official commit `65961e2cd524f1746e855357c1991a9d3f639892`.
+- Preserved all older downloads, including the separately labeled historical experiment.
+- Kept the original hardware recipe: D5 HIGH, gain 8 dB, chip maximum 22 dBm, I2C D6/D7. Header and initialization match the previous standard build.
+- No tracked upstream application changes, MQTT hacks, or extra PR port.
+- Updated the manual build default and added embedded-version, application-start and clean-upstream checks to the collector.
+- Added versioned UF2/OTA/source bundle, checksums, build provenance and credits. No hardware flashed or tested; BLE timeout recovery remains unverified.
+
 ## 2026-11-04
 
 - Added standard E22P/I2C alpha v2.8.2.d5f1619, upstream d5f16191ca28b01b5024f590f04a67f25d66f1b1; retained all 2.8.1 downloads.

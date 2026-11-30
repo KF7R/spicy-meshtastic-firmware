@@ -1,5 +1,10 @@
 # Credits and source provenance
 
+The current standard 2.8.3 build uses official Meshtastic commit
+`65961e2cd524f1746e855357c1991a9d3f639892` and the same ascendr E22P recipe credited
+below. See [2.8.3 source and reproduction details](docs/E22P-2.8.3.md).
+The historical PR10531 credits apply only to the separately labeled 2.8.2 experiment.
+
 - **Meshtastic contributors**: firmware, radio/power handling, nRF52840 support, and the original Seeed XIAO kit variant. Source: https://github.com/meshtastic/firmware . The checked-in variant and original UF2 derive from commit `8e6a88d06f44cad26f1e8d7cd402939ccacb9b4c` (v2.8.1.8e6a88d).
 - **ascendr**: published Spicy E22P hardware recipe, https://github.com/ascendr/firmware/tree/spicy-e22p , commit `cb718ee5ff294739232a5efefd4b53c8f6720af8`. Credit for D5 module enable, gain compensation 8 dB, and chip maximum 22 dBm belongs to that source.
 - **Seeed Studio**: XIAO nRF52840 hardware and kit pinout.
