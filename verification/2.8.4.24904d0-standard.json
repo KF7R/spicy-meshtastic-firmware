@@ -16,8 +16,6 @@
   "application_end": "0xdb800",
   "uf2_sha256": "a1b2a0933f583334af051b302ed79bf8366e3515fa3fdbc51cba7c5c64c1f549",
   "uf2_bytes": 1478656,
-  "extra_pr_applied": false,
-  "hardware_definitions_match_previous_standard_build": true,
   "flash_used": 739176,
   "flash_available": 815104,
   "ram_used": 97136,
@@ -27,5 +25,5 @@
   "platformio_version": "6.2.0",
   "gcc_version": "12.3.1",
   "framework_commit": "0fd295f13203e93df19d578073646ec32f2bf45a",
-  "source_bundle_sha256": "60ae63eec26d2f960423a34047ffa067545190b83ffa3b1ae2cc1b13925ad037"
+  "source_bundle_sha256": "f5fd615672473f22140e3f842dcab7c321cf75f71bab055dc6436746d5aa2392"
 }
