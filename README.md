@@ -14,9 +14,9 @@ See [build details, credits and installation](docs/E22P-2.8.4.md) and
 This is for **E22P/I2C**, not the E22-900M33S 2 W module. No device was flashed.
 The previous BLE verification timeout remains unverified on hardware.
 
-## Retained 2.8.3 alpha build (2026-11-29)
+## 2.8.3 alpha build (2026-11-29, downloads removed)
 
-[UF2](firmware-spicy_e22p_i2c-2.8.3.65961e2.uf2) | [OTA ZIP](firmware-spicy_e22p_i2c-2.8.3.65961e2-ota.zip) | [Bundle](Spicy-E22P-I2C-2.8.3.65961e2.zip) | [Build details](docs/E22P-2.8.3.md) | [Checksums](verification/2.8.3.65961e2-standard.json)
+The 2.8.3.65961e2 downloads were removed on 2026-12-25 because the binaries contained a local build-machine path. Use 2.8.4 instead. Records kept: [build details](docs/E22P-2.8.3.md) | [checksums](verification/2.8.3.65961e2-standard.json)
 
 ## Retained 2.8.2 alpha builds (2026-11-04)
 
