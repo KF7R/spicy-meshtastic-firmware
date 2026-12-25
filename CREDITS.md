@@ -1,8 +1,8 @@
 # Credits and source provenance
 
-The current standard 2.8.3 build uses official Meshtastic commit
-`65961e2cd524f1746e855357c1991a9d3f639892` and the same ascendr E22P recipe credited
-below. See [2.8.3 source and reproduction details](docs/E22P-2.8.3.md).
+The current standard 2.8.4 build uses official Meshtastic commit
+`24904d026546b3cab49344010a1948474e725d2f` and the same ascendr E22P recipe credited
+below. See [2.8.4 source and reproduction details](docs/E22P-2.8.4.md).
 The historical PR10531 credits apply only to the separately labeled 2.8.2 experiment.
 
 - **Meshtastic contributors**: firmware, radio/power handling, nRF52840 support, and the original Seeed XIAO kit variant. Source: https://github.com/meshtastic/firmware . The checked-in variant and original UF2 derive from commit `8e6a88d06f44cad26f1e8d7cd402939ccacb9b4c` (v2.8.1.8e6a88d).
@@ -10,7 +10,7 @@ The historical PR10531 credits apply only to the separately labeled 2.8.2 experi
 - **Seeed Studio**: XIAO nRF52840 hardware and kit pinout.
 - **EBYTE**: E22P radio module hardware.
 - **RadioLib contributors, Adafruit nRF52 Arduino contributors, PlatformIO, and other upstream dependencies**: radio driver, framework, and build tools. Their respective copyright notices and licenses remain applicable.
-- **KF7R**: repository maintenance and distribution of this custom build. Porting, build scripts and documentation were prepared with OpenAI Codex assistance.
+- **KF7R**: repository maintenance and distribution of this custom build. Porting, build scripts and documentation were prepared with OpenAI Codex assistance; the 2.8.4 build and its documentation with Claude Code.
 
 This is a community custom build; no endorsement by the projects or manufacturers above is implied. E22P and E22-900M33S 2W are distinct configurations.
 

@@ -1,5 +1,12 @@
 # Changes
 
+## 2026-12-25
+
+- Added standard E22P/I2C build v2.8.4.24904d0 (upstream 2.8 Beta) from official commit `24904d026546b3cab49344010a1948474e725d2f`.
+- Kept the original hardware recipe: D5 HIGH, gain 8 dB, chip maximum 22 dBm, I2C D6/D7. Variant files match the 2.8.3 build.
+- No tracked upstream application changes or extra PR port. All older downloads are preserved.
+- Updated the manual build default, README, credits and versioned verification record. No hardware flashed or tested; BLE timeout recovery remains unverified.
+
 ## 2026-11-29
 
 - Added standard E22P/I2C alpha v2.8.3.65961e2 from official commit `65961e2cd524f1746e855357c1991a9d3f639892`.
