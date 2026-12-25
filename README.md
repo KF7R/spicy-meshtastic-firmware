@@ -20,7 +20,7 @@ The 2.8.3.65961e2 downloads were removed on 2026-12-25 because the binaries cont
 
 ## Retained 2.8.2 alpha builds (2026-11-04)
 
-The 2.8.1 firmware downloads below are retained. New builds use official **v2.8.2.d5f1619** (d5f16191ca28b01b5024f590f04a67f25d66f1b1), not the revoked 2.8.2 release.
+The 2.8.1 downloads have since been removed. These builds use official **v2.8.2.d5f1619** (d5f16191ca28b01b5024f590f04a67f25d66f1b1), not the revoked 2.8.2 release.
 
 - **Standard E22P/I2C:** [build and artifacts](https://github.com/KF7R/spicy-meshtastic-firmware/actions/runs/41800952073), environment spicy_e22p_i2c. Compilation and UF2/OTA validation passed.
 - **Experimental duplicate MQTT uplinks:** [successful build and tests](https://github.com/KF7R/spicy-meshtastic-firmware/actions/runs/41802323525), separate environment spicy_e22p_i2c_pr10531. See [scope, credits, source and test plan](docs/PR10531-2.8.2.md). This is a conservative adaptation of PR10531, not an unmodified cherry-pick. It preserves normal dispatch and opaque-PKI handling and only adds accepted decoded duplicates.
@@ -36,7 +36,9 @@ No hardware is flashed by these workflows. MQTT analytics must be tested on a pr
 
 Use GitHub's Download raw file button. Keep the OTA ZIP intact; the source/build bundle is not an OTA image. The experimental environment has a distinct target name and Android may reject it when the installed firmware advertises another target. Use the correct UF2 over USB for the initial experimental install rather than bypassing the target check by renaming. Hardware testing is still required. Versioned checksums are in [verification/](verification/).
 
-## Retained 2.8.1 build
+## 2.8.1 build record (downloads removed)
+
+The 2.8.1.8e6a88d downloads were removed on 2026-12-25 because they contained a local build-machine path. Use the current build above. The hardware settings and flashing steps below still apply.
 
 This build ports the published E22P changes from [ascendr/firmware cb718ee5](https://github.com/ascendr/firmware/commit/cb718ee5ff294739232a5efefd4b53c8f6720af8) to [official Meshtastic v2.8.1.8e6a88d](https://github.com/meshtastic/firmware/releases/tag/v2.8.1.8e6a88d). GitHub's releases API identified this as the latest published alpha during this task on October 1, 2026 (America/Phoenix).
 
@@ -85,7 +87,7 @@ The build log, effective preprocessor definitions, UF2 validation result, and li
 
 ## Flashing
 
-Use this firmware on the XXtra Spicy nRF52840 E22P hardware with the wiring above. Save a configuration backup first if desired. Double-tap reset to enter its UF2 bootloader, then copy the supplied `.uf2` to the bootloader drive. Wait for the copy to finish and the device to restart. Reconnect and check that version `2.8.1.8e6a88d` is reported. Do not use an erase or factory-reset image for this update. An ordinary UF2 application update is intended to retain configuration, although preservation has not been tested on the user's hardware.
+Use this firmware on the XXtra Spicy nRF52840 E22P hardware with the wiring above. Save a configuration backup first if desired. Double-tap reset to enter its UF2 bootloader, then copy the supplied `.uf2` to the bootloader drive. Wait for the copy to finish and the device to restart. Reconnect and check that the version you flashed is reported. Do not use an erase or factory-reset image for this update. An ordinary UF2 application update is intended to retain configuration, although preservation has not been tested on the user's hardware.
 
 ## Build another version with GitHub Actions
 
@@ -100,9 +102,9 @@ See [CHANGELOG.md](CHANGELOG.md) for changes and [CREDITS.md](CREDITS.md) for de
 
 ## Android Bluetooth OTA package
 
-Download [firmware-spicy_e22p_i2c-2.8.1.8e6a88d-ota.zip](firmware-spicy_e22p_i2c-2.8.1.8e6a88d-ota.zip) using GitHub's **Download raw file** control. Keep this ZIP intact when selecting it as local firmware in an Android updater. The larger Spicy-E22P-I2C build bundle and GitHub artifact wrapper ZIPs are not DFU packages; extract an artifact wrapper once to obtain the inner `-ota.zip`.
+Download [firmware-spicy_e22p_i2c-2.8.4.24904d0-ota.zip](firmware-spicy_e22p_i2c-2.8.4.24904d0-ota.zip) using GitHub's **Download raw file** control. Keep this ZIP intact when selecting it as local firmware in an Android updater. The larger Spicy-E22P-I2C build bundle and GitHub artifact wrapper ZIPs are not DFU packages; extract an artifact wrapper once to obtain the inner `-ota.zip`.
 
-This package was generated from the existing verified E22P HEX using PlatformIO's bundled Adafruit nRF utility, with the upstream XIAO board settings: device type 0x0052 and SoftDevice requirement 0x0123. It contains an application BIN, DFU init DAT and manifest.json (legacy Nordic DFU 0.5); no bootloader or SoftDevice image. Its 692,652-byte firmware payload was compared byte for byte with the original UF2. ZIP integrity passed. SHA256: `102ec46b173919428aa8be6386b3f8d0a084f912e7830029d97e6bb8cb1bf844`.
+Record of the removed 2.8.1 OTA package: it was generated from the existing verified E22P HEX using PlatformIO's bundled Adafruit nRF utility, with the upstream XIAO board settings: device type 0x0052 and SoftDevice requirement 0x0123. It contains an application BIN, DFU init DAT and manifest.json (legacy Nordic DFU 0.5); no bootloader or SoftDevice image. Its 692,652-byte firmware payload was compared byte for byte with the original UF2. ZIP integrity passed. SHA256: `102ec46b173919428aa8be6386b3f8d0a084f912e7830029d97e6bb8cb1bf844`.
 
 Android support depends on the installed app's local-file/legacy Nordic DFU support and the XIAO's installed bootloader and SoftDevice. These have not been identified or tested on this user's device. See [official Android update documentation](https://github.com/meshtastic/Meshtastic-Android/blob/main/docs/en/user/firmware.md). If local firmware is offered, connect by Bluetooth, open Settings → Advanced → Firmware Update and select this custom package. Do not select generic official Seeed firmware in place of the custom E22P build. If the updater rejects the package, stop and use USB UF2 recovery or investigate compatibility; do not replace the bootloader just to force the update.
 
